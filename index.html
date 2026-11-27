@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="ru">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -20,48 +20,88 @@
     .pkg.active { border-color: #38bdf8; background: #0c4a6e; }
     .pkg-uc { font-size: 16px; font-weight: 700; color: #facc15; }
     .pkg-price { font-size: 14px; font-weight: 600; color: #e2e8f0; margin-top: 6px; }
-    .btn { width: 100%; padding: 15px; border: none; border-radius: 12px; background: linear-gradient(90deg, #0284c7, #38bdf8); color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+    .btn { width: 100%; padding: 15px; border: none; border-radius: 12px; background: linear-gradient(90deg, #0284c7, #38bdf8); color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 8px; display: block; text-align: center; text-decoration: none; }
     .btn:active { opacity: 0.85; }
+    .btn-secondary { background: #334155; margin-top: 10px; font-size: 14px; padding: 12px; }
+    .btn-copy { background: #0c4a6e; border: 1px solid #38bdf8; color: #38bdf8; padding: 10px; border-radius: 10px; font-size: 14px; font-weight: 600; width: 100%; cursor: pointer; margin-top: 10px; }
+    .row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #334155; font-size: 14px; }
+    .row:last-child { border-bottom: none; }
+    .row-val { font-weight: 700; color: #f8fafc; }
+    .card-num { font-size: 19px; font-weight: 800; color: #facc15; letter-spacing: 1px; margin: 8px 0 4px; text-align: center; }
+    .recipient { font-size: 14px; color: #cbd5e1; text-align: center; font-weight: 600; }
+    .note { font-size: 13px; color: #94a3b8; line-height: 1.45; margin: 0; }
+    .hidden { display: none; }
   </style>
 </head>
 <body>
   <div class="header">
     <h1>⚡ RAPTOR UC SHOP</h1>
-    <p>PUBG Mobile тезкор тўлдириш</p>
+    <p> Пополнение PUBG Mobile быстро и надёжно</p>
   </div>
 
-  <div class="card">
-    <label class="label">1. Ўйинчи ID рақамини киритинг</label>
-    <input type="number" id="playerId" placeholder="Масалан: 5123456789" />
-  </div>
-
-  <div class="card">
-    <label class="label">2. UC пакетини танланг</label>
-    <div class="grid" id="packages">
-      <div class="pkg active" onclick="selectPkg(this, '60 UC', '10 сомон')"><div class="pkg-uc">60 UC</div><div class="pkg-price">10 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '120 UC', '20 сомон')"><div class="pkg-uc">120 UC</div><div class="pkg-price">20 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '180 UC', '30 сомон')"><div class="pkg-uc">180 UC</div><div class="pkg-price">30 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '240 UC', '40 сомон')"><div class="pkg-uc">240 UC</div><div class="pkg-price">40 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '325 UC', '48 сомон')"><div class="pkg-uc">325 UC</div><div class="pkg-price">48 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '660 UC', '90 сомон')"><div class="pkg-uc">660 UC</div><div class="pkg-price">90 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '720 UC', '100 сомон')"><div class="pkg-uc">720 UC</div><div class="pkg-price">100 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '985 UC', '140 сомон')"><div class="pkg-uc">985 UC</div><div class="pkg-price">140 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '1320 UC', '182 сомон')"><div class="pkg-uc">1320 UC</div><div class="pkg-price">182 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '1800 UC', '225 сомон')"><div class="pkg-uc">1800 UC</div><div class="pkg-price">225 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '2125 UC', '272 сомон')"><div class="pkg-uc">2125 UC</div><div class="pkg-price">272 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '2460 UC', '315 сомон')"><div class="pkg-uc">2460 UC</div><div class="pkg-price">315 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '3850 UC', '435 сомон')"><div class="pkg-uc">3850 UC</div><div class="pkg-price">435 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '4510 UC', '525 сомон')"><div class="pkg-uc">4510 UC</div><div class="pkg-price">525 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '5170 UC', '620 сомон')"><div class="pkg-uc">5170 UC</div><div class="pkg-price">620 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '6310 UC', '755 сомон')"><div class="pkg-uc">6310 UC</div><div class="pkg-price">755 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '8100 UC', '865 сомон')"><div class="pkg-uc">8100 UC</div><div class="pkg-price">865 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '9900 UC', '1095 сомон')"><div class="pkg-uc">9900 UC</div><div class="pkg-price">1095 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '11950 UC', '1305 сомон')"><div class="pkg-uc">11950 UC</div><div class="pkg-price">1305 сомон</div></div>
-      <div class="pkg" onclick="selectPkg(this, '16200 UC', '1740 сомон')"><div class="pkg-uc">16200 UC</div><div class="pkg-price">1740 сомон</div></div>
+  <!-- Экран 1: Выбор пакета -->
+  <div id="orderSection">
+    <div class="card">
+      <label class="label">1.  ID  Игрока</label>
+      <input type="number" id="playerId" placeholder="Масалан: 5123456789" />
     </div>
+
+    <div class="card">
+      <label class="label">2.Выбрать UC пакет </label>
+      <div class="grid" id="packages">
+        <div class="pkg active" onclick="selectPkg(this, '60 UC', '10 сомон')"><div class="pkg-uc">60 UC</div><div class="pkg-price">10 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '120 UC', '20 сомон')"><div class="pkg-uc">120 UC</div><div class="pkg-price">20 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '180 UC', '30 сомон')"><div class="pkg-uc">180 UC</div><div class="pkg-price">30 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '240 UC', '40 сомон')"><div class="pkg-uc">240 UC</div><div class="pkg-price">40 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '325 UC', '48 сомон')"><div class="pkg-uc">325 UC</div><div class="pkg-price">48 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '660 UC', '90 сомон')"><div class="pkg-uc">660 UC</div><div class="pkg-price">90 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '720 UC', '100 сомон')"><div class="pkg-uc">720 UC</div><div class="pkg-price">100 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '985 UC', '140 сомон')"><div class="pkg-uc">985 UC</div><div class="pkg-price">140 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '1320 UC', '182 сомон')"><div class="pkg-uc">1320 UC</div><div class="pkg-price">182 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '1800 UC', '225 сомон')"><div class="pkg-uc">1800 UC</div><div class="pkg-price">225 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '2125 UC', '272 сомон')"><div class="pkg-uc">2125 UC</div><div class="pkg-price">272 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '2460 UC', '315 сомон')"><div class="pkg-uc">2460 UC</div><div class="pkg-price">315 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '3850 UC', '435 сомон')"><div class="pkg-uc">3850 UC</div><div class="pkg-price">435 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '4510 UC', '525 сомон')"><div class="pkg-uc">4510 UC</div><div class="pkg-price">525 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '5170 UC', '620 сомон')"><div class="pkg-uc">5170 UC</div><div class="pkg-price">620 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '6310 UC', '755 сомон')"><div class="pkg-uc">6310 UC</div><div class="pkg-price">755 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '8100 UC', '865 сомон')"><div class="pkg-uc">8100 UC</div><div class="pkg-price">865 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '9900 UC', '1095 сомон')"><div class="pkg-uc">9900 UC</div><div class="pkg-price">1095 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '11950 UC', '1305 сомон')"><div class="pkg-uc">11950 UC</div><div class="pkg-price">1305 сомон</div></div>
+        <div class="pkg" onclick="selectPkg(this, '16200 UC', '1740 сомон')"><div class="pkg-uc">16200 UC</div><div class="pkg-price">1740 сомон</div></div>
+      </div>
+    </div>
+
+    <button class="btn" onclick="goToPayment()">Пополнить</button>
   </div>
 
-  <button class="btn" onclick="submitOrder()">Буюртма бериш</button>
+  <!-- Экран 2: Оплата переводом на карту -->
+  <div id="paymentSection" class="hidden">
+    <div class="card">
+      <label class="label">Информация</label>
+      <div class="row"><span> ID Игрока:</span><span class="row-val" id="summaryId">—</span></div>
+      <div class="row"><span>Пакет:</span><span class="row-val" id="summaryPkg" style="color:#facc15;">—</span></div>
+      <div class="row"><span>Цена пакета:</span><span class="row-val" id="summaryPrice" style="color:#38bdf8;">—</span></div>
+    </div>
+
+    <div class="card">
+      <label class="label">Перевод на карту Корти Милли Таджикистан</label>
+      <div class="card-num">5058 2704 2691 1888</div>
+      <div class="recipient">ПОЛУЧАТЕЛЬ: BOTIRCHON. P. H</div>
+      <button class="btn-copy" onclick="copyCard()">📋 Копировать номер Карты</button>
+    </div>
+
+    <div class="card">
+      <p class="note">
+        1. Отправте точную сумму.<br/>
+        2. Скриншот чека.<br/>
+        3. Нажимая кнопка внизу напишите про заказ и отправьте скриншот чек.
+      </p> 
+    </div>
+
+    <button class="btn" onclick="sendOrderToBot()">✅ Оплатил, Отправьте чек</button>
+    <button class="btn btn-secondary" onclick="backToOrder()">← Главное меню</button>
+  </div>
 
   <script>
     const tg = window.Telegram.WebApp;
@@ -69,6 +109,8 @@
 
     let selectedUC = "60 UC";
     let selectedPrice = "10 сомон";
+    const cardNumber = "5058270426911888";
+    const botUsername = "RaptorUCshop_bot";
 
     function selectPkg(el, uc, price) {
       document.querySelectorAll('.pkg').forEach(p => p.classList.remove('active'));
@@ -77,18 +119,39 @@
       selectedPrice = price;
     }
 
-    function submitOrder() {
+    function goToPayment() {
       const id = document.getElementById('playerId').value.trim();
       if (!id || id.length < 6) {
-        tg.showAlert("Илтимос, тўғри Player ID рақамини киритинг!");
+        tg.showAlert("Player ID введите!");
         return;
       }
-      const orderData = JSON.stringify({
-        player_id: id,
-        package: selectedUC,
-        price: selectedPrice
+      document.getElementById('summaryId').textContent = id;
+      document.getElementById('summaryPkg').textContent = selectedUC;
+      document.getElementById('summaryPrice').textContent = selectedPrice;
+
+      document.getElementById('orderSection').classList.add('hidden');
+      document.getElementById('paymentSection').classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    function backToOrder() {
+      document.getElementById('paymentSection').classList.add('hidden');
+      document.getElementById('orderSection').classList.remove('hidden');
+    }
+
+    function copyCard() {
+      navigator.clipboard.writeText(cardNumber).then(() => {
+        tg.showAlert("Карта рақами нусхаланди: 5058 2704 2691 1888");
+      }).catch(() => {
+        tg.showAlert("Карта: 5058270426911888");
       });
-      tg.sendData(orderData);
+    }
+
+    function sendOrderToBot() {
+      const id = document.getElementById('playerId').value.trim();
+      const text = `Новый заказ (Raptor UC Shop):\nID: ${id}\nПакет: ${selectedUC}\nСумма: ${selectedPrice}\n\nТўлов чекини илова қиламан:`;
+      const url = `https://t.me/${botUsername}?text=${encodeURIComponent(text)}`;
+      tg.openTelegramLink(url);
     }
   </script>
 </body>
