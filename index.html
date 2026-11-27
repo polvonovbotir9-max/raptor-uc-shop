@@ -43,7 +43,7 @@
   <div id="orderSection">
     <div class="card">
       <label class="label">1.  ID  Игрока</label>
-      <input type="number" id="playerId" placeholder="Масалан: 5123456789" />
+      <input type="number" id="playerId" placeholder="Например: 5123456789" />
     </div>
 
     <div class="card">
@@ -99,7 +99,7 @@
       </p> 
     </div>
 
-    <button class="btn" onclick="sendOrderToBot()">✅ Оплатил, Отправьте чек</button>
+    <button class="btn" onclick="sendOrderToBot(BtrRAPTOR)">✅ Оплатил, Отправьте чек</button>
     <button class="btn btn-secondary" onclick="backToOrder()">← Главное меню</button>
   </div>
 
@@ -141,7 +141,7 @@
 
     function copyCard() {
       navigator.clipboard.writeText(cardNumber).then(() => {
-        tg.showAlert("Карта рақами нусхаланди: 5058 2704 2691 1888");
+        tg.showAlert("Карта скопирована: 5058 2704 2691 1888");
       }).catch(() => {
         tg.showAlert("Карта: 5058270426911888");
       });
